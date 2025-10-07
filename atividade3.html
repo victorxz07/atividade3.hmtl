@@ -1,0 +1,165 @@
+<h3>Nossos Serviços</h3>
+<ul>
+    <li>Desenvolvimento Web</li>
+    <li>Aplicativos Mobile</li>
+    <li>Consultoria em TI</li>
+    <li>Suporte Técnico</li>
+</ul>
+<h3>Etapas do Projeto</h3>
+<ol>
+    <li>Planejamento</li>
+    <li>Análise de Viabilidade</li>
+    <li>Execução</li>
+    <li>Testes</li>
+    <li>Entrega</li>
+</ol>
+<h3>Cadastro de Cliente</h3>
+<form action="/cadastro" method="post">
+    <div>
+        <label for="nome_completo">Nome Completo:</label>
+        <input type="text" id="nome_completo" name="nome_completo" required>
+    </div>
+    
+    <div>
+        <label for="email_cadastro">E-mail:</label>
+        <input type="email" id="email_cadastro" name="email_cliente" required>
+    </div>
+    
+    <div>
+        <label for="senha">Senha:</label>
+        <input type="password" id="senha" name="senha_cliente" required>
+    </div>
+    
+    <fieldset>
+        <legend>Gênero:</legend>
+        <input type="radio" id="masculino" name="genero" value="M">
+        <label for="masculino">Masculino</label>
+        
+        <input type="radio" id="feminino" name="genero" value="F">
+        <label for="feminino">Feminino</label>
+        
+        <input type="radio" id="nao_informar" name="genero" value="NI" checked>
+        <label for="nao_informar">Prefiro não informar</label>
+    </fieldset>
+
+    <div>
+        <label for="data_nasc">Data de Nascimento:</label>
+        <input type="date" id="data_nasc" name="data_nascimento" required>
+    </div>
+    
+    <div>
+        <input type="submit" value="Cadastrar">
+    </div>
+</form>
+<h3>Entre em Contato</h3>
+<form action="/contato" method="post">
+    <div>
+        <label for="nome_contato">Nome:</label>
+        <input type="text" id="nome_contato" name="nome" required>
+    </div>
+    
+    <div>
+        <label for="email_contato">E-mail:</label>
+        <input type="email" id="email_contato" name="email" required>
+    </div>
+    
+    <div>
+        <label for="assunto">Assunto:</label>
+        <input type="text" id="assunto" name="assunto" required>
+    </div>
+    
+    <div>
+        <label for="mensagem">Mensagem:</label>
+        <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+    </div>
+    
+    <div>
+        <input type="submit" value="Enviar Mensagem">
+    </div>
+</form>
+<h3>Tabela de Funcionários</h3>
+<table border="1">
+    <thead>
+        <tr>
+            <th>Nome</th>
+            <th>Cargo</th>
+            <th>Setor</th>
+            <th>E-mail</th>
+            <th>Telefone</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Ana Silva</td>
+            <td>Gerente de Projetos</td>
+            <td>TI</td>
+            <td>ana.s@empresa.com</td>
+            <td>(11) 98765-4321</td>
+        </tr>
+        <tr>
+            <td>Bruno Costa</td>
+            <td>Analista Júnior</td>
+            <td>Financeiro</td>
+            <td>bruno.c@empresa.com</td>
+            <td>(11) 91234-5678</td>
+        </tr>
+        <tr>
+            <td>Carla Mendes</td>
+            <td>Designer Sênior</td>
+            <td>Marketing</td>
+            <td>carla.m@empresa.com</td>
+            <td>(11) 92345-6789</td>
+        </tr>
+        <tr>
+            <td>David Santos</td>
+            <td>Estagiário</td>
+            <td>RH</td>
+            <td>david.s@empresa.com</td>
+            <td>(11) 93456-7890</td>
+        </tr>
+        <tr>
+            <td>Elisa Pereira</td>
+            <td>Diretora Executiva</td>
+            <td>Presidência</td>
+            <td>elisa.p@empresa.com</td>
+            <td>(11) 94567-8901</td>
+        </tr>
+    </tbody>
+</table>
+<h3>Tabela de Preços - Pizzaria</h3>
+<table border="1">
+    <thead>
+        <tr>
+            <th>Sabor</th>
+            <th>Tamanho</th>
+            <th>Preço</th>
+            <th>Promoção</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Calabresa</td>
+            <td>Grande</td>
+            <td>R$ 45,00</td>
+            <td>Nenhuma</td>
+        </tr>
+        <tr>
+            <td>Marguerita</td>
+            <td>Média</td>
+            <td>R$ 38,00</td>
+            <td>Nenhuma</td>
+        </tr>
+        <tr>
+            <td>Frango com Catupiry</td>
+            <td>Grande</td>
+            <td>R$ 52,00</td>
+            <td>Quarta-feira, 15% OFF!</td>
+        </tr>
+        <tr>
+            <td>Doce de Leite</td>
+            <td>Pequena</td>
+            <td>R$ 30,00</td>
+            <td>Nenhuma</td>
+        </tr>
+    </tbody>
+</table>
